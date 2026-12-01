@@ -1,16 +1,15 @@
-## Hi there 👋
+# Happyrilla
 
-<!--
-**Happyrilla/Happyrilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### i am happyrilla. a coder that just does this for fun.
 
-Here are some ideas to get you started:
+### my main project is:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [The Hub](https://github.com/happyrilla/the-hub)
+The hub is a hub containing a sort of different Tools, Games, and Media.
+
+
+## idk how to contact me. just send an error on the hub asking me for contact stuff
+
+Have a nice day, and check out some of my repos.
+
+if you believe in god, than god bless you.
